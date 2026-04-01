@@ -1,0 +1,20 @@
+use#104	simple table	start page has an empty table with headers task, description, deadline, priority, is complete, and action as shown on the preview	1
+use#105	update button binding	if the user checks the 'is complete' checkbox the update button disappears from the tuple	5
+use#106	added tuple display	the new tuple added will display the provided entries from the dialog including the task, description, deadline, and priority as formatted and shown on the preview	10
+use#107	successful update	if the user clicks update on the dialog and the dialog is valid and the tuple is updated properly a success toaster will display saying that the task was updated successfully	5
+use#108	successful delete	if the user clicks the delete button on the tuple the tuple will be deleted from the table and a success toaster will display saying that the task was deleted successfully	5
+use#109	dialog reusability	the task dialog must be a component of its own separate from the page component and be triggered and recycled from the update and add button	10
+use#110	successful add	if user clicks add button and all entries are filled out properly the dialog will close and a new tuple is added to the table with all fields formatted like shown on the preview of the instruction sheet and a success toaster will display saying that the task was added successfully	5
+use#111	is complete checkbox	the new tuple will display a checkbox under the 'is complete' column that is not checked by default	5
+use#112	empty validation	the title and description textboxes must validate for empty entries and if empty, the textbox will turn red and display a small error message underneath the textbox	5
+use#113	date picker	the date picker must display a calender when clicked just like on the preview allowing the user to pick any day of the year and display in the format mm/dd/yyyy	5
+use#114	update/delete button	the new tuple will display an update and delete button under the action column	5
+use#115	update dialog	if the user clicks the 'update' button on a tuple, the task dialog appears updating the title from 'add task' to 'edit task' and changing the icon from a plus icon to an edit icon as shown on the preview, populating all the provided fields from the tuple selected and hiding the title textbox (this is because titles should not be editable after they are created because of distinction)	6
+use#116	validation return	if user clicks add button but the form is not valid i.e. the title or description textboxes are empty, or the title is not unique, or the deadline is not selected, or the priority radio is not selected, the dialog stays open and the textbox that is invalid shows the error accordingly	5
+use#117	radio button	the priority radio button must allow user to mutually exclusively select between low med and high	5
+use#118	cancel button	if user clicks the cancel button the dialog closes and the to do table does not change	2
+use#119	notifications	all notifications must look like a toaster and be on the lower right side of the app to avoid covering the buttons on top	5
+use#120	distinct validation	the title textbox must also be unique from the existing titles added to the table and if the title is not unique then the textbox will turn red and display a small error message underneath the textbox	5
+use#121	banner bar	page has an upper banner with a title labeled 'FRAMEWORKS' and on the right side of the banner there is an add button with an add icon to the left side of the label as shown on the preview in the instruction sheet	1
+use#122	add dialog	when user clicks the add button, a dialog prompts with a header that contains a title 'add task', a body that contains a title textbox, a description textbox, a deadline date picker, a priority radio button, and a footer that contains an 'add' and 'cancel' button with icons in front of each of those buttons (the radio button and date picker can be pre-populated as shown on the preview but not required)	10
+use#124	tools	application uses an SPA framework like React, Vue, Angular and a materials library like MUI, Vuetify, Bootstrap 5
